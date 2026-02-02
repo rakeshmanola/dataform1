@@ -1,0 +1,6 @@
+config {
+    type: "table",
+    tags: ["table1"],
+    name: "table1"
+}
+select * from raw.campaign101
